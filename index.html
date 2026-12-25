@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z1F3BZ9DL6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Z1F3BZ9DL6');
+</script>
+<meta charset="UTF-8">
+<title>Home Sweet Home</title>
+<style>
+    html { overflow-y: scroll; }
+    body { background-color: #f4f4f4; font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    
+    .main-table { width: 1000px; border-collapse: collapse; margin: 20px auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    
+    .header { background-color: #ff7f00; color: white; padding: 30px; text-align: center; }
+    .header h1 { margin: 0; font-size: 32px; }
+    .header p { margin: 5px 0 0; font-size: 16px; }
+
+    .sidebar { width: 240px; vertical-align: top; background-color: #ffffff; padding: 25px; border-right: 1px solid #eeeeee; }
+    .content { vertical-align: top; padding: 30px; background-color: #ffffff; }
+
+    .menu-title { font-weight: bold; border-bottom: 2px solid #ff7f00; margin-bottom: 10px; padding-bottom: 5px; color: #333; font-size: 16px; }
+    .menu-list { list-style: none; padding: 0; margin: 0 0 30px 0; }
+    .menu-list li { margin-bottom: 10px; }
+    
+    .menu-list a { text-decoration: underline; color: #0000ff; cursor: pointer; font-size: 14px; }
+    .menu-list a:hover { color: #ff7f00; }
+    .menu-list a.active { font-weight: normal; color: #ff7f00; text-decoration: none; }
+
+    .first-public-release { color: #cc0000; }
+
+    .content-section { display: none; }
+    .content-section.active { display: block; }
+
+    .content h2 { border-bottom: 2px solid #ff7f00; padding-bottom: 5px; margin-top: 25px; color: #ff7f00; font-size: 22px; }
+
+    .download-btn { 
+        display: inline-block; 
+        background-color: #41a5ee; 
+        color: white; 
+        padding: 12px 20px; 
+        text-decoration: none; 
+        border-radius: 6px; 
+        font-weight: bold; 
+        margin: 15px 0; 
+        font-size: 18px;
+    }
+    .download-btn:hover { background-color: #2d8bd6; }
+
+    .lang-box { border-left: 4px solid #ff7f00; background-color: #fafafa; padding: 15px; margin: 15px 0; line-height: 1.6; font-size: 14px; }
+    
+    .screenshot-item { display: inline-block; margin-right: 12px; text-align: center; text-decoration: none; color: #333; font-size: 11px; }
+    .screenshot-item img { border: 1px solid #ddd; width: 130px; display: block; margin-bottom: 5px; border-radius: 4px; }
+
+    footer { text-align: center; padding: 20px; background-color: #eeeeee; font-size: 14px; color: #666; }
+</style>
+<script>
+    function showSection(id) {
+        var sections = document.getElementsByClassName('content-section');
+        for (var i = 0; i < sections.length; i++) { sections[i].classList.remove('active'); }
+        var links = document.querySelectorAll('.menu-list a');
+        for (var i = 0; i < links.length; i++) { links[i].classList.remove('active'); }
+        var target = document.getElementById(id);
+        if (!target) {
+            id = 'home';
+            target = document.getElementById(id);
+        }
+        if (target) target.classList.add('active');
+        var activeLinks = document.querySelectorAll('a[href="#' + id + '"]');
+        activeLinks.forEach(function(l) { l.classList.add('active'); });
+    }
+    window.onload = function() {
+        var hash = window.location.hash.substring(1) || 'home';
+        showSection(hash);
+    }
+    window.onhashchange = function() {
+        showSection(window.location.hash.substring(1));
+    }
+</script>
+</head>
+<body>
+
+<table class="main-table">
+    <tr>
+        <td colspan="2" class="header">
+            <h1>Home Sweet Home</h1>
+            <p>Software & Games</p>
+        </td>
+    </tr>
+    <tr>
+        <td class="sidebar">
+            <div class="menu-title">Home / Начало</div>
+            <ul class="menu-list">
+                <li><a href="#home">Main page / Главна страница</a></li>
+            </ul>
+
+            <div class="menu-title">Programs / Програми</div>
+            <ul class="menu-list">
+                <li><a href="#prog-1">Subtitle Line Joiner</a></li>
+                <li><a href="#prog-2">Super Subtitle Fixer</a></li>
+                <li><a href="#prog-3">Master Chef Cook Timer</a></li>
+                <li><a href="#prog-4">Mini Multi-Tool</a></li>
+                <li><a href="#prog-5">Digital Releaser</a></li>
+                <li><a href="#prog-6">DreamBook</a></li>
+                <li><a href="#prog-7">IMDb Movie Randomizer</a></li>
+            </ul>
+            
+            <div class="menu-title">Games / Игри</div>
+            <ul class="menu-list">
+                <li><a href="#game-1">Deal or No Deal / Сделка или не</a></li>
+            </ul>
+        </td>
+        <td class="content">
+
+            <div id="home" class="content-section active">
+                <h2 style="margin-top:0;">Main page / Главна страница</h2>
+                <div class="lang-box">
+                    Release history:<br><br>
+                    2026-12-06 — Master Chef Cook Timer — v2.15<br>
+                    2026-12-06 — Subtitle Line Joiner — v3.50a<br>
+                    2026-12-06 — Super Subtitle Fixer — v3.50a<br>
+                    2026-12-06 — Digital Releaser — v1.70 <span class="first-public-release">(Coming soon...)</span><br>
+                    2026-11-01 — Digital Releaser — v1.60<br>
+                    2026-09-06 — Master Chef Cook Timer — v2.14<br>
+                    2026-09-01 — IMDb Movie Randomizer — v1.00<br>
+                    2026-09-01 — DreamBook — v1.00<br>
+                    2026-08-01 — Digital Releaser — v1.50<br>
+                    2026-07-01 — Mini Multi-Tool — v3.00<br>
+                    2026-06-24 — Updated Subtitle Line Joiner and Super Subtitle Fixer<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;screenshots to the last version<br>
+                    2026-05-01 — Digital Releaser — v1.20 <span class="first-public-release">(First Public Release)</span><br>
+                    2026-05-01 — Subtitle Line Joiner — v3.30<br>
+                    2026-05-01 — Super Subtitle Fixer — v3.21<br>
+                    2026-03-27 — Master Chef Cook Timer — v2.13a<br>
+                    2026-03-16 — Deal Or No Deal — v2.1 (BG)<br>
+                </div>
+            </div>
+            
+            <!-- СЕКЦИЯ 1: SUBTITLE LINE JOINER -->
+            <div id="prog-1" class="content-section">
+                <h2 style="margin-top:0;">Download</h2>
+                <p>Latest version: <b>v3.50a</b></p>
+                <a class="download-btn" href="C/Subtitle Tools.rar">⬇ Download Now</a>
+
+                <h2>Описание (BG)</h2>
+                <div class="lang-box">
+                    🇧🇬 WinZY's Subs Line Joiner – Твоят инструмент за перфектни субтитри!<br><br>
+                    Омръзна ли ти от субтитри, в които всеки ред е прекалено кратък и накъсан? Subs Line Joiner е мощно и елегантно решение, създадено специално за фенове на киното и преводачи!<br><br>
+                    🚀 Какво прави програмата?<br><br>
+                    Интелигентно слива два последователни кратки реда в един общ блок от два реда. Край на досадното премигване на текст!<br><br>
+                    ✨ Топ функции и прецизен контрол:<br><br>
+
+                    • Пълен контрол на времето: Ти определяш максималната продължителност на новия слят ред (напр. 5.1 сек.). Ако двата реда заедно надвишават това време, програмата няма да ги слее, за да не станат трудни за четене!<br>
+                    • Интелигентен интервал: Сливането се активира само ако разстоянието (gap) между двата реда е до 0.5 секунди – идеално за плавен диалог!<br>
+                    • Shortcut Drop: Просто хвърли файловете върху иконата на програмата и тя ще ги обработи мигновено!<br>
+                    • Drag & Drop: Влачи и пускай файлове директно в отворения прозорец.<br>
+                    • Multi-Format: Пълна поддръжка на .srt, .ass и .sub (с автоматично коригиране на FPS).<br>
+                </div>
+
+                <h2>Instructions (EN)</h2>
+                <div class="lang-box">
+                    🇺🇸 WinZY's Subs Line Joiner – The Ultimate Subtitle Power-Tool!<br><br>
+                    Tired of fragmented subtitles with lines that are way too short? Subs Line Joiner is a sleek, high-performance tool designed for movie enthusiasts and sub-editors!<br><br>
+                    🚀 <b>What does it do?</b><br><br> It intelligently merges two consecutive short lines into a single, clean two-line block. No more annoying text flickering!<br><br>
+                    ✨ <b>Key Features & Precision Control:</b><br><br>
+                    • Custom Duration Limit: You decide the max duration (e.g., 5.1 sec).<br>
+                    • If the combined lines exceed this limit, the program won't join them, keeping your subs readable!<br>
+                    • Smart Gap Detection: Lines are joined only if the gap between them is within 0.5 seconds – perfect for smooth natural dialogue!<br>
+                    • Shortcut Drop: Simply drop your files onto the program icon, and it processes them instantly!<br>
+                    • Drag & Drop: Fully supported file dropping directly into the app window.<br>
+                    • Multi-Format Support: Works perfectly with .srt, .sub, and .ass (including FPS header fixes).<br>
+                    • The Smart "JJ" Rule: The only tool that knows when a single person is speaking! If the first line starts with an uppercase and the second with a lowercase – boom, they merge using your custom marker!<br>
+                    • Total Limit Control: You decide the duration of the lines and the character threshold for the "Short Mode."
+                </div>
+
+                <h2>Features</h2>
+                <ul>
+                    <li>Automatic line merging based on timing and text length</li>
+                    <li>Supports SRT / SUB / ASS</li>
+                    <li>UTF-8 and Windows-1251 output</li>
+                    <li>Drag & Drop support</li>
+                    <li>Portable</li>
+                </ul>
+
+                <h2>Screenshots</h2>
+                <div style="margin-top:15px;">
+                    <a href="screens/Subtitle Line Joiner EN.png" target="_blank" class="screenshot-item"><img src="screens/Subtitle Line Joiner EN.png">(EN)</a>
+                    <a href="screens/Subtitle Line Joiner BG.png" target="_blank" class="screenshot-item"><img src="screens/Subtitle Line Joiner BG.png">(BG)</a>
+                    <a href="screens/Subtitle Line Joiner EN Python Version.png" target="_blank" class="screenshot-item"><img src="screens/Subtitle Line Joiner EN Python Version.png">EN Python Version</a>
+                </div>
+                <h2>Contact</h2>
+                <p>Email: <b>Moriya123@protonmail.com</b> | YouTube: <a href="https://www.youtube.com/@TripleStar102/videos" target="_blank">@3 Stars</a></p>
+            </div>
+
+            <!-- СЕКЦИЯ 2: SUPER SUBTITLE FIXER -->
+            <div id="prog-2" class="content-section">
+                <h2 style="margin-top:0;">Download</h2>
+                <p>Latest version: <b>v3.50a</b></p>
+                <a class="download-btn" href="/C/Subtitle Tools.rar">⬇ Download Now</a>
+
+                <h2>Описание (BG)</h2>
+                <div class="lang-box">
+                    🇧🇬 Писнало ти е от „счупени“ субтитри?<br><br>
+Лош тайминг, редове, които изчезват твърде бързо, или досадни тирета, които развалят изживяването? Кажи „сбогом“ на проблемите!<br>
+WinZY's SUPER SUBTITLE FIXER е тук, за да вдъхне нов живот на твоите филми. Вече с модерен графичен интерфейс и светкавична скорост!<br><br>
+
+🚀 КАКВО ПРАВИ ТАЗИ ПРОГРАМА?<br><br>
+
+• Интелигентен Тайминг: Автоматично изчислява идеалното време за престой на всеки ред според броя на символите. Край на бързането да прочетеш текста!<br>
+• Диалогов „Детокс“: Премахва излишните и грозни тирета в началото на диалозите за по-чист и професионален вид.<br>
+• Масова обработка: Защо да губиш време? Маркирай цял сезон на сериал и ги оправи всички наведнъж с един клик!<br>
+• Пълна съвместимост: Работи перфектно с SRT и SUB формати.<br><br>
+
+WinZY's SUPER SUBTITLE FIXER – Защото твоето кино заслужава перфектни субтитри!
+                </div>
+
+                <h2>Instructions (EN)</h2>
+                <div class="lang-box">🇺🇸 Tired of "broken" subtitles?<br><br>
+Poor timing, lines that disappear too fast, or annoying dashes ruining the vibe?<br>
+Say goodbye to the mess!<br>
+WinZY's Super Subtitle Fixer is here to breathe new life into your subtitles.<br>
+
+Now with a sleek modern GUI and lightning-fast performance!<br><br>
+
+🚀 WHAT’S UNDER THE HOOD?<br><br>
+
+• Smart Timing: Automatically calculates the perfect duration for every line based on character count.<br>
+  No more racing to finish a sentence!<br>
+• Dialogue "Detox": Strips away unnecessary dashes from the start of lines for a cleaner, cinematic look.<br>
+• Batch Processing: Why waste time? Select a whole TV show season and fix it all at once with a single click!<br>
+• Format Support: Works flawlessly with both SRT and SUB files.<br>
+• Sexy Orange UI: A fresh, neon-vibe interface that looks absolutely stunning on dark mode.<br>
+• Real-time Stats: See exactly how many lines were extended and how many dashes were fixed.<br>
+• Saves in UTF‑8 and Windows‑1251 for full compatibility<br>
+• Drag & Drop support<br>
+• Portable<br>
+• 100% Freeware — no ads, no subscriptions<br><br>
+
+Perfect for translators, editors, fansub groups, and anyone who wants<br>
+professional‑quality subtitles without manual editing.<br>
+Lightweight, fast, and completely free!<br><br>
+
+WinZY's Super Subtitle Fixer – Give your movies the subtitles they deserve!<br>
+                </div>
+
+                <h2>Features</h2>
+                <ul>
+                    <li>Supports SRT / SUB</li>
+                    <li>UTF-8 and Windows-1251 output</li>
+                    <li>Drag & Drop support</li>
+                    <li>Portable</li>
+                </ul>
+
+                <h2>Screenshots</h2>
+                <div style="margin-top:15px;">
+                    <a href="screens/Super Subtitle Fixer EN.png" target="_blank" class="screenshot-item"><img src="screens/Super Subtitle Fixer EN.png">(EN)</a>
+                    <a href="screens/Super Subtitle Fixer BG.png" target="_blank" class="screenshot-item"><img src="screens/Super Subtitle Fixer BG.png">(BG)</a>
+                    <a href="screens/Super Subtitle Fixer EN Python Version.png" target="_blank" class="screenshot-item"><img src="screens/Super Subtitle Fixer EN Python Version.png">EN Python Version</a>
+                </div>
+                <h2>Contact</h2>
+                <p>Email: <b>Moriya123@protonmail.com</b> | YouTube: <a href="https://www.youtube.com/@TripleStar102/videos" target="_blank">@3 Stars</a></p>
+            </div>
+
+            <!-- СЕКЦИЯ 3: КЛОНИРАНА ПРОГРАМА (ТУК РЕДАКТИРАЙТЕ ТЕКСТА) -->
+            <div id="prog-3" class="content-section">
+                <h2 style="margin-top:0;">Download</h2>
+                <p>Latest version: <b>v2.15</b></p>
+                <a class="download-btn" href="C/Master Chef Cook Timer v2.15.rar">⬇ Download Now</a>
+
+                <h2>Описание (BG)</h2>
+                <div class="lang-box">🌟 Вдигнете нивото в кухнята с най-добрия кулинарен асистент!<br>
+Независимо дали варите деликатен сос или печете празнична пуйка, Master Chef Cook Timer гарантира перфектни резултати чрез прецизност и интелигентни технологии.<br><br>
+
+✨ Екстри и възможности:<br><br>
+
+• Логика с двоен таймер: Управлявайте Общото време за готвене и същевременно следете Интервалите за бъркане. Никога повече загоряла храна!<br>
+• Интелигентно възстановяване: 🛡️ Максимална сигурност. При срив на системата, рестарт или спиране на тока, таймерът автоматично се възобновява точно оттам, където е спрял.<br>
+• Глобална езикова поддръжка: Напълно преведен на 16 езика (Български, Английски, Руски, Немски, Френски, Италиански и др.).<br>
+• Интеграция в системния трей: Стартирайте програмата във фонов режим. Посочете иконата до часовника, за да видите оставащото време, без да отваряте прозореца.<br>
+• Персонализирани аларми: Изберете продължителност на сигнала (10, 20, 30 сек.) или активирайте Постоянен звън за най-критичните моменти.<br>
+• Автоматично рестартиране: Настройте интервала за бъркане или общия таймер да се повтарят автоматично – идеално за циклични задачи.<br>
+• Бърз старт: Стартирайте стандартни таймери (3, 5, 10, 15 мин.) само с два клика или задайте свое собствено време за бърз достъп.<br><br>
+
+📝 Инструкции за употреба:<br><br>
+
+• Настройка на времето: Кликнете върху полето "Общо време". Въведете продължителността (ЧЧ:ММ:СС).<br>
+• Интервал за бъркане (Опционално): Въведете през колко време искате напомняне за разбъркване.<br>
+• Старт: Натиснете бутона СТАРТ. Лентата за напредък и часовникът ще започнат отброяването.<br>
+• Спиране на алармата: Когато чуете сигнала, натиснете големия оранжев бутон СПРИ АЛАРМАТА.<br>
+• Мултитаскинг: Минимизирайте приложението в системния трей, за да не пречи на екрана ви. Погледнете иконата за бърза справка.<br>
+• Персонализация: Използвайте менюто Настройки, за да смените езика, да включите предупрежденията при изход или да обърнете посоката на лентата за напредък.<br>
+                </div>
+
+                <h2>Instructions (EN)</h2>
+                <div class="lang-box">🌟 Elevate your culinary game with the ultimate kitchen companion!<br>
+Whether you are simmering a delicate sauce or roasting a complex feast, the Master Chef Cook Timer ensures perfection through precision and smart technology.<br><br>
+
+✨ Premium Features (Extras):<br><br>
+
+• Dual-Timer Logic: Manage your Total Cooking Time while simultaneously tracking Stir Intervals. Never burn a meal again!<br>
+• Smart Recovery System: 🛡️ Industry-leading safety. If your computer crashes, restarts, or loses power, the timer automatically resumes exactly where it left off.<br>
+• Global Language Support: Fully localized in 16 languages (English, Bulgarian, Russian, German, French, Italian, and more).<br>
+• System Tray Integration: Run the app in the background. Hover over the icon in the tray to see live remaining time without opening the window.<br>
+• Customizable Alarms: Choose your alert duration (10, 20, 30 sec) or set it to Continuous Mode for those critical moments.<br>
+• Auto-Restart Options: Set the stir interval or the total timer to loop automatically—perfect for repetitive cooking tasks.<br>
+• Quick Start Presets: Launch common timers (3, 5, 10, 15 min) with just two clicks or set your own custom quick-launch time.<br><br>
+
+📝 User Instructions:<br><br>
+
+• Set the Time: Click on the "Total Time" box. Type the duration (HH:MM:SS).<br>
+• Stir Interval (Optional): Enter how often you need to stir or check the dish.<br>
+• Start: Hit START. The progress bar and clock will begin their countdown.<br>
+• Managing Alarms: When the alarm rings, click the large orange STOP ALARM button.<br>
+• Multi-tasking: Minimize the app to the System Tray to keep your workspace clean. Hover over the tray icon for a quick status check.<br>
+• Customization: Use the Settings menu to change languages, toggle exit warnings, or flip the progress bar direction.<br>
+                </div>
+
+                <h2>Features</h2>
+                <ul>
+                    <li>Feature one</li>
+                    <li>Feature two</li>
+                    <li>Feature three</li>
+                    <li>Supports Windows 10/11</li>
+                </ul>
+
+                <h2>Screenshots</h2>
+                <div style="margin-top:15px;">
+                    <a href="screens/Timer1.png" target="_blank" class="screenshot-item"><img src="screens/Timer1.png">Screen EN 1</a>
+                    <a href="screens/Timer2.png" target="_blank" class="screenshot-item"><img src="screens/Timer2.png">Screen EN 2</a>
+                    <a href="screens/Timer3.png" target="_blank" class="screenshot-item"><img src="screens/Timer3.png">Screen EN 3</a>
+                    <a href="screens/Timer4.png" target="_blank" class="screenshot-item"><img src="screens/Timer4.png">Снимка BG</a>
+                </div>
+                <h2>Contact</h2>
+                <p>Email: <b>Moriya123@protonmail.com</b> | YouTube: <a href="https://www.youtube.com/@TripleStar102/videos" target="_blank">@3 Stars</a></p>
+            </div>
+
+            <div id="prog-4" class="content-section">
+                <h2 style="margin-top:0;">Download</h2>
+                <p>Latest version: <b>v3.00</b></p>
+                <a class="download-btn" href="C/Mini MultiTool v3.00.rar">⬇ Download Now</a>
+
+                <h2>Описание (BG)</h2>
+                <div class="lang-box">
+• Mini Multi-Tool v3.00 е универсално софтуерно приложение за Windows, което обединява в себе си множество полезни инструменти за управление на файлове, изчисления и системни функции в един компактен интерфейс.<br>
+
+• Основни модули и функции:<br>
+
+• 1. Mini Explorer (Мини Експлорер): Вграден файлов браузър, подобен на Windows Explorer. Позволява навигация по дисковете, история на посетените папки (напред/назад), управление на любими папки (Desktop, Downloads и др.) и системни контекстни менюта.<br>
+- Копиране на имена: С един клик можете да копирате само имената на избраните файлове/папки (без пътя).<br>
+- Копиране на пълни пътища: Възможност за копиране на абсолютния път до файла заедно с името му (Path + Name).<br>
+• 2. File Transfer (Трансфер на файлове): Разширен инструмент за копиране и преместване на файлове. Поддържа опашка от задачи, пауза и възобновяване, следене на скоростта в реално време (MB/s) и опция за запазване на оригиналните дата и час на файловете и папките.<br>
+• 3. Custom File Date (Промяна дата на файл): Мощен инструмент за масова промяна на времевите отпечатъци на файлове и папки (дата на създаване, модификация и достъп). Поддържа промяна на **EXIF метаданни** за JPEG снимки и позволява филтриране по разширение (функция "Не променяй").<br>
+• 4. Clipboard Logger (Лог на клипборда): Автоматично записва историята на копирания текст в текстови файлове, организирани по дати. Полезно за възстановяване на важна информация, която сте копирали през деня.<br>
+• 5. FPS Converter & GPU Compare:** Инструменти за геймъри и видео редактори. Позволява изчисляване на промяната във времетраенето при смяна на кадровите честоти (FPS) и процентно сравнение на производителността между две видеокарти.<br>
+• 6. Time Calculator (Времеви калкулатор): Специализиран калкулатор за събиране и изваждане на времеви интервали във формат (ЧЧ:ММ:СС) и превръщане на десетични минути в реално време.<br>
+• 7. Unit & Data Converter (Превръщане на единици):<br>
+- Мерни единици: Километри в мили, инчове в сантиметри, килограми в паундове, Целзий във Фаренхайт и др.<br>
+- Данни: Преобразуване между битове, байтове, KB, MB, GB, TB и т.н.<br>
+- Мрежа: Изчисляване на скорост на интернет (Mbps към MB/s и др.).<br>
+• 8. Percentages (Проценти): Бързи калкулации за проценти, включително изчисляване на ДДС разлика.<br>
+• 9. Text Tools (Текст инструменти): Трансформация на текст – ГЛАВНИ букви, малки букви или всяка дума с главна буква (Title Case).<br>
+
+• Системни екстри:<br>
+• Многоезичност:** Поддръжка на 17 езика, включително български.<br>
+• Трей функционалност:** Възможност за минимизиране в системната лента (до часовника) за фонова работа.<br>
+• Стартиране с Windows:** Опция за автоматично пускане при включване на компютъра.<br>
+• Персонализация:** Запомня последната позиция на прозореца и избрания език.</div>
+
+                <h2>Instructions (EN)</h2>
+                <div class="lang-box">• Mini Multi-Tool v3.00 is a versatile Windows utility application that consolidates various productivity tools, file management features, and calculators into a single, lightweight interface.<br>
+
+• Key Modules and Features:<br>
+
+• 1. Mini Explorer: A built-in file browser similar to Windows Explorer. It features disk navigation, history (back/forward), quick access to system folders (Desktop, Downloads, etc.), and integrated shell icons.<br>
+- Copy Names Only: Quickly grab the names of selected files and folders without their parent directories.<br>
+- Copy Full Paths: Copy the absolute location of files (Path + Name) with a single command.<br>
+• 2. File Transfer: An advanced file copying/moving system. It includes a task queue, pause/resume capabilities, real-time speed monitoring (MB/s), and the ability to preserve original file/folder timestamps during transfer.<br>
+• 3. Custom File Date: A robust tool for batch modifying file and folder timestamps (Created, Modified, and Accessed dates). It also supports updating **JPEG EXIF data** and includes an exclusion filter to skip specific file types.<br>
+• 4. Clipboard Logger: Automatically monitors and logs clipboard text history into daily text files. Excellent for keeping track of snippets and important copied information throughout the day.<br>
+• 5. FPS Converter & GPU Compare: Designed for gamers and video professionals. It calculates duration shifts when converting between different frame rates (FPS) and provides a percentage-based performance comparison between two GPUs.<br>
+• 6. Time Calculator: A specialized calculator for adding or subtracting time durations (HH:MM:SS) and converting decimal minutes into standard time formats.<br>
+• 7. Unit & Data Converter:<br>
+- Measurement Units: Convert between Kilometers/Miles, Inches/Centimeters, Kilograms/Pounds, Celsius/Fahrenheit, etc.<br>
+- Digital Data: Conversion between bits, bytes, KB, MB, GB, TB, PB.<br>
+- Network Speed: Convert internet speeds (e.g., Mbps to MB/s).<br>
+• 8. Percentages: Fast calculation of percentage values, including VAT calculations and X of Y ratios.<br>
+• 9. Text Tools: Instant text transformation, including UPPERCASE, lowercase, and Title Case.<br>
+
+• System Features:<br>
+• Multi-language Support: Translated into 17 languages, including English, Bulgarian, Russian, German, and more.<br>
+• Minimize to Tray: Can run in the background via the system tray to save taskbar space.<br>
+• Start with Windows: Option to automatically launch the application upon system startup.<br>
+• Persistence: Saves user settings, window location, and the last used language.</div>
+
+                <h2>Features</h2>
+                <ul></ul>
+
+                <h2>Screenshots</h2>
+                <div style="margin-top:15px;"></div>
+                    <a href="screens/MMT1.png" target="_blank" class="screenshot-item"><img src="screens/MMT1.png">Screen BG 1</a>
+                    <a href="screens/MMT2.png" target="_blank" class="screenshot-item"><img src="screens/MMT2.png">Screen BG 2</a>
+                    <a href="screens/MMT3.png" target="_blank" class="screenshot-item"><img src="screens/MMT3.png">Screen BG 3</a>
+                <h2>Contact</h2>
+                <p></p>
+            </div>
+
+            <div id="prog-5" class="content-section">
+                <h2 style="margin-top:0;">Download</h2>
+                <p>Latest version: <b>v1.60</b></p>
+                <a class="download-btn" href="C/Digital_Releaser_v1.60_win-x64_small_requires-dotnet8.7z">⬇ Download Now</a>
+
+                <h2>Описание (BG)</h2>
+                <div class="lang-box">My site is free and does not allow me to upload large files,<br>
+so I am sharing all versions of the program in this link.<br>
+The link will be deactivated in 1-2 weeks!<br><br>
+
+The file is 47,8 MB and include:<br><br>
+
+Digital_Releaser_v1.60_win-x64_big_portable_no-dotnet.7z<br>
+Digital_Releaser_v1.60_win-x64_small_requires-dotnet8.7z<br>
+DigitalReleaserSetup.exe<br><br>
+
+Temp Download Link:<br><br>
+https://1fichier.com/?3uicu3w0scza1cnoku8m<br><br>
+
+If you know of a good, free file-hosting site<br>
+that keeps files for 1-2 weeks or more,<br>
+let me know so I can upload it there.<br>
+                </div>
+
+                <h2>Instructions (EN)</h2>
+                <div class="lang-box">Review by: Robert Condorache @ <span class="first-public-release">Softpedia</span><br>
+https://www.softpedia.com/get/Multimedia/Audio/Other-AUDIO-Tools/Digital-Releaser.shtml<br><br>
+
+Digital Releaser (Digital Studio) — Overview<br><br>
+
+<li>Short description - Digital Releaser is:<br>
+MP3/FLAC Releaser, NFO Viewer/Fixer, SFV Checker/Creator/Cleaner,<br>
+MP3/FLAC codec version viewer...<br><br>
+
+<li>Long description:<br><br>
+
+Digital Releaser is an all-in-one Windows desktop toolkit<br>
+for preparing music releases in a “scene-style” structure.<br>
+It combines a release folder/name generator, audio inspector,<br>
+NFO/INFO builder + editor, automatic file renaming/copying,<br>
+playlist + SFV generation, plus two standalone mini-apps:<br>
+an NFO Viewer and an SFV Checker/Creator.<br><br>
+
+
+What It’s For<br><br>
+
+- Building a correctly named release folder (artist/album/tags/group)<br>
+  fast and consistently<br>
+- Scanning audio files and extracting technical + tag info (MP3/FLAC)<br>
+- Generating a formatted NFO/INFO text with tracklist, totals, sizes,<br>
+  dates, etc.<br>
+- Creating the final release output: renamed files, optional cover images,<br>
+  playlists, SFV checksum file, and “sidecar” files (like .log) when detected<br>
+- Handling multi-disc releases and VINYL-style naming rules<br>
+- Opening and fixing Broken NFO files (Code Page 437)<br>
+- Checking SFV integrity or creating SFV files directly from Explorer<br>
+  context menu<br><br>
+
+
+Main Workflow (3 Steps)<br>
+
+Step 1: Load files<br>
+
+- Open files or whole folders, or drag & drop into the file list.<br>
+- The app inspects files and shows a detailed table (format, encoder,<br>
+  bitrate, sample rate, channels, bits-per-sample for FLAC, duration,<br>
+  size, validation status).<br>
+- Builds an initial release name automatically from your inputs<br>
+  and selections.<br><br>
+
+Step 2: Info Page (metadata)<br>
+
+- Fill in release date, street date, source, country, encoder, label,<br>
+  catalog number, type/genre/style, links, notes.<br>
+- Most fields are combo-driven (fast picking), with editable/extendable lists.<br><br>
+
+Step 3: NFO / Info Preview<br>
+
+- Generates the final NFO/INFO text using a template.<br>
+- You can edit the preview manually before creating the release.<br>
+- “Pop-out Preview” opens a dedicated preview/editor window<br>
+  for comfortable editing.<br><br>
+
+
+Release Naming Engine (Scene-Style)<br>
+
+Digital Releaser automatically builds the folder name using a structured formula:<br>
+
+- Artist and Album are normalized (spaces → underscores)<br>
+- Adds optional tags such as:<br>
+- Catalog number (optionally in brackets)<br>
+- Language tag (e.g. “BG”)<br>
+- Additions: INTERNAL, PROPER, REPACK, DIRFIX, NFOFIX, CUEFIX, RERIP, PROOFFIX,<br>
+  TRACKFIX, READNFO, REAL PROPER, REAL REPACK, plus custom addition text<br>
+- Type tags (multi-select capable)<br>
+- Source (WEB/CD/VINYL/…)<br>
+- Disc count tags for multi-disc (e.g. 2CD, 3xLP, 2xVINYL)<br>
+- FLAC technical tags: 16BIT/24BIT, 44KHZ/48KHZ/96KHZ/…, or compact “16-44”<br>
+  mode depending on setting<br>
+- Year<br>
+- Folder separator is configurable:<br>
+- Either _-_<br>
+- Or simple -<br>
+- Track filename separator is configurable:<br>
+- Either -<br>
+- Or _<br>
+- The group suffix is handled separately (e.g. -GROUP, with optional _INT behavior)<br><br>
+
+You can also manually edit the release name; the preview updates accordingly.<br>
+
+
+Release Creation (What Gets Generated)<br>
+
+When you click Create Release, the app creates the release folder and produces:<br>
+
+- Renamed + copied audio files into the new release directory<br>
+- Playlist(s) (.m3u) using the generated filenames<br>
+- NFO file (.nfo) created from the preview text (including any manual edits)<br>
+- SFV file (.sfv) with CRC32 checksums (no comment lines)<br>
+
+It also supports extra behaviors:<br>
+
+- Multi-disc output<br>
+- Disc-aware numbering (e.g. 101, 102… then 201, 202…)<br>
+- Disc playlists and a global playlist strategy (configurable)<br>
+- CUE support<br>
+- Detects and parses .cue files<br>
+- Copies the cue and rewrites the FILE "..." line to match the renamed audio<br>
+  filename<br>
+- ID3/metadata extras (optional)<br>
+- Optional writing of track/disc numbering into tags:<br>
+- MP3: writes ID3v2 frames TRCK and TPOS<br>
+- FLAC: writes TRACK/DISC fields (including Xiph/Vorbis fields)<br>
+- Case control<br>
+- Option to force lowercase naming behavior for certain outputs<br>
+  (including CRC format in SFV)<br><br>
+
+
+VINYL Mode<br>
+
+A special mode designed for vinyl rips and vinyl-style track naming:<br>
+
+- Mode switch: DIGITAL / VINYL (ANALOG)<br>
+- Enforces/validates vinyl track codes like A1, A2, B1, B2, C1, C2...<br>
+- Uses vinyl side codes as track prefixes in filenames and playlists<br>
+  where appropriate<br>
+- Vinyl playlists can be:<br>
+- Separate (per side / disc logic)<br>
+- Single (one combined playlist for the whole vinyl release)<br><br>
+
+
+Covers System (Smart Cover Handling)<br>
+
+Digital Releaser can detect cover images and integrate them into<br>
+the release:<br>
+
+- Scans folders for .jpg/.jpeg cover candidates<br>
+- Shows a warning if covers exist but you didn’t classify them<br>
+  (optional “Covers Warning” setting)<br>
+- Lets you classify images via the Proof menu as:<br>
+  - Proof, Front, Back, Inside, CD, Booklet, Inlay, Digipak, Cover<br>
+- Prevents conflicts (the same image cannot be assigned to multiple<br>
+  cover kinds)
+- Generates cover filenames in a consistent scheme, including numbering<br>
+  when multiple files exist for the same kind<br><br>
+
+
+Playlists (Multi-Disc Logic)<br>
+
+For multi-disc releases the program can generate playlists in<br>
+different styles:<br>
+
+- Disc playlists per disc<br>
+- Global playlist behavior options:<br>
+- “Intelligent” multi .m3u (global references disc playlists)<br>
+- “Oldschool” multi .m3u (single list style)<br><br>
+
+
+NFO / INFO Template System<br>
+
+- Uses info_template.nfo from the app folder if present<br>
+- If missing, it falls back to an embedded template and can write<br>
+  it out automatically<br>
+- Works in Code Page 437 so classic ASCII art renders correctly<br>
+- Template tokens get replaced (examples):<br>
+- #Artist, #Album, #Genre, #Style, #Year, #Label, #Catalog, #Country, #Source,<br>
+  #Encoder, #Quality, #Tracks, #Time, #Size<br>
+- Covers and covers type fields<br>
+- Tracklist block and release notes block<br>
+- Tracklist generation is formatted to fit a fixed-width layout<br>
+  (classic scene NFO style)<br><br>
+
+
+Built-in Tool: NFO Viewer<br>
+
+A standalone viewer/editor specialized for NFO files:<br>
+
+- Can open .nfo directly (standalone mode)<br>
+- ASCII art friendly rendering (CP437 handling)<br>
+- Optional clickable links inside NFO text:<br>
+- Detects URLs/domains and turns them into clickable links<br>
+- Optional underline toggle<br>
+- Optional “show filename in title”<br>
+- Optional “Save As… fix” button:<br>
+- Detects broken line breaks and can save a corrected copy<br>
+  (useful for NFOs with bad CR/LF formatting)<br>
+- Optional custom icon support via nfo.ico<br>
+- File association tools:<br>
+- Associate / remove .nfo association<br><br>
+
+
+Built-in Tool: SFV Checker + SFV Creator<br>
+
+A standalone SFV utility inside the program:<br>
+
+- Open an .sfv and verify files against CRCs<br>
+- Create SFV from a folder selection<br>
+- Windows integration:<br>
+- Associate .sfv files to open in the SFV Checker<br>
+- Adds Explorer context menu action: “Create .SFV File”<br>
+  (works for files/folders)<br>
+- Convenience options:<br>
+- Completion sound on/off<br>
+- Custom icon support via sfv.ico (for the window and integration)<br>
+- Show filename in title<br>
+- Auto-scroll behavior<br><br>
+
+
+Quality-of-Life / UI Extras<br>
+
+- Hide Preview toggle (cleaner workspace when needed)<br>
+- Release Dir override: force output to a chosen target directory,<br>
+  independent of source location<br>
+- Separate Taskbar Apps: optional separate taskbar grouping for<br>
+  the different windows/tools<br>
+- Add/Remove Fields: configurable UI behavior for managing combo options<br>
+  (Type/Genre/Label/etc.)<br>
+- Settings persist in config.json in the app directory<br><br>
+
+
+In One Sentence<br>
+
+Digital Releaser is a “release factory” for music: you load your audio,<br>
+pick your tags, generate a professional scene-style NFO, and export a clean,<br>
+fully renamed, playlist + SFV verified release folder—while also having an<br>
+NFO viewer and SFV tool built directly into the same app.<br>
+</div>
+
+                <h2>Features</h2>
+                <li>Supports Windows 10/11 - x64 only!</li>
+                <ul></ul>
+
+                <h2>Screenshots</h2>
+                <div style="margin-top:15px;"></div>
+                    <a href="screens/d1.png" target="_blank" class="screenshot-item"><img src="screens/d1.png">Screen EN 1</a>
+                    <a href="screens/d2a.png" target="_blank" class="screenshot-item"><img src="screens/d2a.png">Screen EN 2</a>
+                    <a href="screens/NFO1.png" target="_blank" class="screenshot-item"><img src="screens/NFO1.png">Compact Mode - Displays as text</a>
+                    <a href="screens/NFO2.png" target="_blank" class="screenshot-item"><img src="screens/NFO2.png">Classic Mode - Displays the text in an 80-column DOS matrix</a>
+
+                <h2>Contact</h2>
+                <p></p>
+            </div>
+
+
+            <!-- СЕКЦИЯ 6: НОВА ПРОГРАМА (ПРАЗНИ ПОЛЕТА) -->
+            <div id="prog-6" class="content-section">
+                <h2 style="margin-top:0;">Download</h2>
+                <p>Latest version: <b>v1.00</b></p>
+                <a class="download-btn" href="/C/Dream Book.rar">⬇ Download Now</a>
+
+                <h2>Описание (BG)</h2>
+                <div class="lang-box">
+                    🇧🇬 🌙 Dream Book – Цифрово съдържание за Съновник<br>
+                         Енциклопедия на съновиденията и съногаданията (I и II том) – Олег Младенов<br>
+                         Издадена: 2011, Труд / КНИГАТА, www.knigatabg.com<br><br>
+
+📖 За какво служи програмата?<br><br>
+Физическото двутомно издание на<br>
+„Съновник – Енциклопедия на съновиденията и съногаданията“ от Олег Младенов<br>
+е монументален труд от 2 тома и над 1700 страници, съдържащ десетки хиляди<br>
+тълкувания и символи.<br><br>
+
+Когато се събудите и помните няколко различни символа от съня си, ръчното<br>
+разлистване и лутане из 1700+ страници може да отнеме много време.<br><br>
+
+Dream Book е вашият бърз цифров указател и спътник за физическата книга!<br>
+С него намирате точния ТОМ и СТРАНИЦА за секунди – записвате всички<br>
+сънувани символи на едно място и просто отваряте книгата директно<br>
+на готовите страници.<br><br>
+
+✨ Основни възможности и предимства:<br>
+⚡ Светкавично търсене в реално време (Live Search):<br>
+Резултатите се филтрират мигновено още докато изписвате думата.<br>
+📚 Пълно двутомно покритие:<br>
+Всяка намерена дума ясно показва тома и страницата във физическото издание.<br>
+🌙 Списък „Моят сън“:<br>
+Сънували сте звезда, луна и гора в една нощ? Добавете ги всички с един клик<br>
+в общ списък. Така имате готов план и разлиствате книгата за секунди!<br>
+⭐ Дневник „Често сънувани“:<br>
+Специално меню за лесно запазване и бърз достъп до вашите любими и повтарящи се символи.<br>
+💻 Компактна и без нужда от инсталация:<br>
+Лек софтуер, който не товари компютъра, работи офлайн и не изисква сложни бази данни.<br>
+🎁 100% Безплатен софтуер (Freeware):<br>
+Напълно свободен за лична употреба.<br>
+                </div>
+
+                <h2>Instructions (EN)</h2>
+                <div class="lang-box">
+                    🇺🇸 N/A<br><br>
+                </div>
+
+                <h2>Features</h2>
+                <ul>
+                    <li>ОС: Windows 10 / Windows 11</li>
+                    <li>Платформа: .NET 8.0 Runtime</li>
+                </ul>
+
+                <h2>Screenshots</h2>
+                <div style="margin-top:15px;">
+                    <!-- Пример за добавяне на снимка:
+                    <a href="screens/image.png" target="_blank" class="screenshot-item"><img src="screens/image.png">Screen 1</a> 
+                    -->
+                    <a href="screens/DreamBook1.png" target="_blank" class="screenshot-item"><img src="screens/DreamBook1.png">(DreamBook1)</a>
+                    <a href="screens/DreamBook2.png" target="_blank" class="screenshot-item"><img src="screens/DreamBook2.png">(DreamBook2)</a>
+                </div>
+
+                <h2>Contact</h2>
+                <p>Email: <b>Moriya123@protonmail.com</b> | YouTube: <a href="https://www.youtube.com/@TripleStar102/videos" target="_blank">@3 Stars</a></p>
+            </div>
+
+            <!-- СЕКЦИЯ 7: НОВА ПРОГРАМА (ПРАЗНИ ПОЛЕТА) -->
+            <div id="prog-7" class="content-section">
+                <h2 style="margin-top:0;">Download</h2>
+                <p>Latest version: <b>v1.00</b></p>
+                <a class="download-btn" href="/C/IMDb Movie Randomizer.rar">⬇ Download Now</a>
+
+                <h2>Описание (BG)</h2>
+                <div class="lang-box">
+                    🇧🇬 Бързо, лесно и умно откриване на филми за всяка киновечер – без безкрайно<br>
+                      скролване и чудене какво да гледате!<br><br>
+                      IMDb Movie Randomizer е безплатен и изключително лек софтуер за Windows,<br>
+                      който ви помага да откриете следващия си любим филм само с едно натискане<br>
+                      на бутона. С богата вградена база данни и интелигентни филтри, програмата избира<br>
+                      перфектното заглавие според вашето настроение и веднага отваря страницата му в IMDb.<br><br>
+
+✨ Основни възможности:<br><br>
+
+🎲 Генериране с 1 клик: Изберете период, жанрове и желана продължителност –<br>
+   получавате мигновено филмово предложение.<br>
+📚 Богата вградена база данни.<br>
+🚫 Защита от повторения: Автоматична история, която гарантира, че никога<br>
+   няма да ви се падне филм, който вече сте генерирали.<br>
+🇧🇬 Официални български заглавия: Показва точните български имена на филмите,<br>
+   извлечени от официалната база на IMDb.<br><br>
+
+🎯 Прецизни филтри:<br><br>
+
+• Десетилетия: от класики преди 80-те до най-новите заглавия от 2020+.<br>
+• 22 Жанра: възможност за комбиниране на до 3 жанра едновременно.<br>
+• Времетраене: филтриране по точни минути (напр. от 90 до 110 мин.).<br><br>
+
+⭐ Списък със запазени (Любими): Запазвайте си интересни заглавия за по-късно<br>
+  и ги отваряйте директно от списъка.<br>
+🌍 17 Езика: Пълен многоезичен интерфейс с локализирани заглавия за всяка държава.<br>
+⚡ Супер лек и преносим (Portable): Написан на чист C++ Win32 — без излишни<br>
+   библиотеки, стартира светкавично и не изисква инсталация.<br>
+
+                </div>
+
+                <h2>Instructions (EN)</h2>
+                <div class="lang-box">
+                    🇺🇸 Instantly find your next movie night pick without the hassle of endless scrolling!<br><br>
+IMDb Movie Randomizer is a lightweight, portable Windows application designed<br>
+to end movie-night indecision. With an extensive embedded offline database<br>
+and powerful filtering options, it instantly delivers tailored movie recommendations<br>
+and opens them directly on IMDb with a single click.<br><br>
+
+✨ Key Features:<br><br>
+
+🎲 1-Click Movie Discovery: Pick your preferred decade, genres, and duration —<br>
+   get an instant recommendation linked directly to IMDb.<br>
+📚 Embedded Offline Database.<br>
+🚫 Zero-Repetition Tracking: Built-in smart history tracker ensures you never<br>
+   receive the same movie suggestion twice.<br>
+🌐 17 Languages & Official AKAs: Displays official localized movie titles<br>
+   in your language using IMDb and Wikidata records.<br><br>
+🎯 Smart & Flexible Filters:<br><br>
+• Decades: From pre-1980 classics all the way to 2020+ releases.<br>
+• 22 Genres: Combine up to 3 genres simultaneously for pinpoint results.<br>
+• Runtime Filter: Set exact minimum and maximum movie duration<br>
+  (e.g., 90 to 110 mins).<br><br>
+⭐  Saved Links (Favorites): Bookmark your favorite generated picks into a personal<br>
+   watchlist and manage them easily.<br>
+⚡ Ultra-Light & Native: Built with pure C++ Win32 API — zero bloat, instant startup,<br>
+   minimal memory usage, and 100% portable (no installation required).<br>
+                </div>
+
+                <h2>Features</h2>
+                <ul>
+                    <li>Windows 7 / 8 / 10 / 11 (64-bit)</li>
+                </ul>
+
+                <h2>Screenshots</h2>
+                <div style="margin-top:15px;">
+                    <!-- Пример за добавяне на снимка:
+                    <a href="screens/image.png" target="_blank" class="screenshot-item"><img src="screens/image.png">Screen 1</a> 
+                    -->
+                    <a href="screens/imdb_en.png" target="_blank" class="screenshot-item"><img src="screens/imdb_en.png">(EN)</a>
+                    <a href="screens/imdb_bg.png" target="_blank" class="screenshot-item"><img src="screens/imdb_bg.png">(BG)</a>
+                </div>
+
+                <h2>Contact</h2>
+                <p>Email: <b>Moriya123@protonmail.com</b> | YouTube: <a href="https://www.youtube.com/@TripleStar102/videos" target="_blank">@3 Stars</a></p>
+            </div>
+
+            <!-- СЕКЦИЯ: ИГРИ -->
+            <div id="game-1" class="content-section">
+                <h2 style="margin-top:0;">Download Game</h2>
+                <p>Latest version: <b>v2.1</b></p>
+                <a class="download-btn" href="C/Deal Or No Deal v2.1.rar">⬇ Download Now</a>
+
+                <h2>Описание на играта (BG)</h2>
+                <div class="lang-box">Сделка или не - класическата игра с кутии. Няма нужда от представяне.</div>
+
+                <h2>Game Instructions (EN)</h2>
+                <div class="lang-box">🇺🇸 Deal Or No Deal - Face the Banker and make the right choice!</div>
+
+                <h2>Screenshots (Game)</h2>
+                <div style="margin-top:15px;">
+                    <a href="screens/Deal1.png" target="_blank" class="screenshot-item"><img src="screens/Deal1.png">Gameplay 1</a>
+                    <a href="screens/Deal2.png" target="_blank" class="screenshot-item"><img src="screens/Deal2.png">Gameplay 2</a>
+                    <a href="screens/Deal3.png" target="_blank" class="screenshot-item"><img src="screens/Deal3.png">Gameplay 3</a>
+                </div>
+                <h2>Contact</h2>
+                <p>Email: <b>Moriya123@protonmail.com</b> | YouTube: <a href="https://www.youtube.com/@TripleStar102/videos" target="_blank">@3 Stars</a></p>
+            </div>
+
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2"><footer>© 2026 Freeware Tools</footer></td>
+    </tr>
+</table>
+</body>
+</html>
